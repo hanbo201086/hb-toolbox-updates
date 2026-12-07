@@ -1,8 +1,20 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.3/HB_toolbox_1.3.apk",
-  "sha256": "f220d782d287d396fc6534c8bf2804c802a66862cece70cb3bc16294a513abaa",
-  "changelog": "1.3：新增在线更新（下载+校验+安装）、性能调度按游戏切换并强制120Hz、分区备份、模块管理、在线模块、在线音乐、背景雪花+星尘",
+  "versionCode": 5,
+  "versionName": "1.32",
+  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.32/HB_toolbox_1.32.apk",
+  "sha256": "4b4e699a452827aab08a7b8b0d29be73697244456f2bbbe63751513c6dc3b738",
+  "changelog": "1.32（累计）：新增在线更新、性能调度、分区备份、模块管理、在线模块、在线音乐；优化页面过渡、检查更新按钮玻璃质感与触摸回弹、背景雪花与星尘",
+  "history": [
+    {
+      "versionCode": 4,
+      "versionName": "1.3",
+      "notes": "新增在线更新、性能调度（强制120Hz、停用厂商游戏工具）、分区备份、模块管理、在线模块、在线音乐；背景加入雪花与星尘"
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.32",
+      "notes": "页面切换加入淡入淡出过渡；检查更新按钮改为液态玻璃并加入触摸回弹"
+    }
+  ],
   "force": false
 }
