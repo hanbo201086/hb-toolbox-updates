@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.32",
-  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.32/HB_toolbox_1.32.apk",
-  "sha256": "92d03c90a3d5cf1e8bfc5141c3db14819a77b76dded01cbf02c7405f8d5d7a23",
-  "changelog": "1.32（累计）：新增在线更新、性能调度、分区备份、模块管理、在线模块、在线音乐；优化页面过渡、检查更新按钮玻璃质感与触摸回弹、背景雪花与星尘",
+  "versionCode": 6,
+  "versionName": "1.33",
+  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.33/HB_toolbox_1.33.apk",
+  "sha256": "c9227a0397b2c67ab69df4d7ccaa70d6be5fbd5451ae8dcf519ca966bb568113",
+  "changelog": "1.33（累计）：在线更新、性能调度、分区备份、模块管理、在线模块、在线音乐；终端新增命令历史/长按复制/多行；页面过渡、玻璃按钮、版本号动态显示",
   "history": [
     {
       "versionCode": 4,
@@ -14,6 +14,11 @@
       "versionCode": 5,
       "versionName": "1.32",
       "notes": "页面切换加入淡入淡出过渡；检查更新按钮改为液态玻璃并加入触摸回弹；修复更新清单缓存导致的检查不到新版本"
+    },
+    {
+      "versionCode": 6,
+      "versionName": "1.33",
+      "notes": "终端新增命令历史（深色弹窗）、长按输出复制、多行命令；移除快捷脚本；首页版本号改为读取安装包"
     }
   ],
   "force": false
