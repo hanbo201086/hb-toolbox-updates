@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.0/HB_toolbox_1.2.apk",
+  "sha256": "69840de49473957e0f350ef3edea3adc6eb795f85d9cbed04dd9773d532b64fa",
+  "changelog": "首个在线更新版本：性能调度、分区备份、模块管理、在线模块、在线音乐、强制高刷、屏蔽温控、冻结应用",
+  "force": false
+}
