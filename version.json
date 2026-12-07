@@ -2,7 +2,7 @@
   "versionCode": 5,
   "versionName": "1.32",
   "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.32/HB_toolbox_1.32.apk",
-  "sha256": "4b4e699a452827aab08a7b8b0d29be73697244456f2bbbe63751513c6dc3b738",
+  "sha256": "92d03c90a3d5cf1e8bfc5141c3db14819a77b76dded01cbf02c7405f8d5d7a23",
   "changelog": "1.32（累计）：新增在线更新、性能调度、分区备份、模块管理、在线模块、在线音乐；优化页面过渡、检查更新按钮玻璃质感与触摸回弹、背景雪花与星尘",
   "history": [
     {
@@ -13,7 +13,7 @@
     {
       "versionCode": 5,
       "versionName": "1.32",
-      "notes": "页面切换加入淡入淡出过渡；检查更新按钮改为液态玻璃并加入触摸回弹"
+      "notes": "页面切换加入淡入淡出过渡；检查更新按钮改为液态玻璃并加入触摸回弹；修复更新清单缓存导致的检查不到新版本"
     }
   ],
   "force": false
