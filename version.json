@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.33",
-  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.33/HB_toolbox_1.33.apk",
-  "sha256": "c9227a0397b2c67ab69df4d7ccaa70d6be5fbd5451ae8dcf519ca966bb568113",
-  "changelog": "1.33（累计）：在线更新、性能调度、分区备份、模块管理、在线模块、在线音乐；终端新增命令历史/长按复制/多行；页面过渡、玻璃按钮、版本号动态显示",
+  "versionCode": 7,
+  "versionName": "1.34",
+  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.34/HB_toolbox_1.34.apk",
+  "sha256": "9c6344d76a42c1124dcbdfa345124883430f2290609918047345ae439403659f",
+  "changelog": "1.34（累计）：修复性能页闪退、按应用锁高刷误判、调度档位不保存、日志弹窗无法滚动复制、模块多实例、恢复默认失效；性能调度新增四档与骁龙/天玑适配、线程绑核、温控守护；性能监控新增单应用记录与统计报告，移除帧率检测与系统/工具板块",
   "history": [
     {
       "versionCode": 4,
@@ -19,6 +19,11 @@
       "versionCode": 6,
       "versionName": "1.33",
       "notes": "终端新增命令历史（深色弹窗）、长按输出复制、多行命令；移除快捷脚本；首页版本号改为读取安装包"
+    },
+    {
+      "versionCode": 7,
+      "versionName": "1.34",
+      "notes": "1. 修复已知 bug：性能页闪退、按应用锁高刷误判「已退出游戏」、调度档位不保存、日志弹窗无法滚动复制、模块服务多实例、恢复默认部分节点写不进去。\n2. 性能调度优化：新增普通/进阶/极速/MAX 四档，MAX 带风险警告；骁龙/天玑自动识别分别适配，可手动切换；冻结厂商调度与游戏加速；游戏线程按类型绑核；高温自动降档；支持一键恢复默认与日志查看。\n3. 性能监控优化：CPU 每核动态占用与实时频率；刷新间隔并入 CPU 卡片；移除系统与工具板块；新增单应用记录与统计报告，自动保存、可保存图片、可逐条删除；移除帧率检测相关功能。"
     }
   ],
   "force": false
