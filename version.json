@@ -2,7 +2,7 @@
   "versionCode": 8,
   "versionName": "1.35",
   "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.35/HB_toolbox_1.35.apk",
-  "sha256": "995f3246293a8d55182785bf3c1c0d2b8f2341554b57af095b5c0fdad18a0ac0",
+  "sha256": "6e2554476fc5135a31aae2f5a1babbd67159e3c747bfdcdf2caef9d47367ade7",
   "changelog": "1.35：性能调度从四档重构为三档（均衡/电竞/满帧），温控稳帧优先，实测打平官方调度；厂商调度屏蔽增强（小米组件级停 PowerKeeper 降帧服务、冻结 joyose 云端、vivo vperf 覆盖）；新增芯片专属优化（天玑 EAS 调度参数、骁龙/天玑老旗舰识别、线程绑核温度释放）；修复 apply.sh 语法错误导致的厂商屏蔽失效；删强制高刷、驱动改名内核驱动；更新弹窗固定大小、更新内容可上下滑动",
   "history": [
     {
