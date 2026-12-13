@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.34",
-  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.34/HB_toolbox_1.34.apk",
-  "sha256": "9c6344d76a42c1124dcbdfa345124883430f2290609918047345ae439403659f",
-  "changelog": "1.34（累计）：修复性能页闪退、按应用锁高刷误判、调度档位不保存、日志弹窗无法滚动复制、模块多实例、恢复默认失效；性能调度新增四档与骁龙/天玑适配、线程绑核、温控守护；性能监控新增单应用记录与统计报告，移除帧率检测与系统/工具板块",
+  "versionCode": 8,
+  "versionName": "1.35",
+  "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.35/HB_toolbox_1.35.apk",
+  "sha256": "995f3246293a8d55182785bf3c1c0d2b8f2341554b57af095b5c0fdad18a0ac0",
+  "changelog": "1.35：性能调度从四档重构为三档（均衡/电竞/满帧），温控稳帧优先，实测打平官方调度；厂商调度屏蔽增强（小米组件级停 PowerKeeper 降帧服务、冻结 joyose 云端、vivo vperf 覆盖）；新增芯片专属优化（天玑 EAS 调度参数、骁龙/天玑老旗舰识别、线程绑核温度释放）；修复 apply.sh 语法错误导致的厂商屏蔽失效；删强制高刷、驱动改名内核驱动",
   "history": [
     {
       "versionCode": 4,
@@ -24,6 +24,11 @@
       "versionCode": 7,
       "versionName": "1.34",
       "notes": "1. 修复已知 bug：性能页闪退、按应用锁高刷误判「已退出游戏」、调度档位不保存、日志弹窗无法滚动复制、模块服务多实例、恢复默认部分节点写不进去。\n2. 性能调度优化：新增普通/进阶/极速/MAX 四档，MAX 带风险警告；骁龙/天玑自动识别分别适配，可手动切换；冻结厂商调度与游戏加速；游戏线程按类型绑核；高温自动降档；支持一键恢复默认与日志查看。\n3. 性能监控优化：CPU 每核动态占用与实时频率；刷新间隔并入 CPU 卡片；移除系统与工具板块；新增单应用记录与统计报告，自动保存、可保存图片、可逐条删除；移除帧率检测相关功能。"
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.35",
+      "notes": "1. 性能调度大重构：四档（普通/进阶/极速/MAX）改为三档（均衡/电竞/满帧）；彻底去掉「关温控+全核拉满」策略，改为温控稳帧优先，实测帧率打平官方调度、内核温度更低。\n2. 厂商调度屏蔽增强：小米改为组件级停用 PowerKeeper 降帧服务（PowerStateMachineService）、冻结 joyose 云端下发、appops 限制；vivo 新增 vperf 配置 overlay；移除联想/红魔/三星分支。\n3. 芯片专属优化：识别具体芯片型号，天玑 1100/1200/8100/8200 等写入 EAS 调度参数（min_granularity/wakeup_granularity/nr_migrate）；线程绑核增加 ≥78℃ 温度释放。\n4. 修复致命 bug：apply.sh 存在多余 done 语法错误，导致整个调度脚本执行失败、厂商屏蔽完全失效。\n5. UI：删除「强制高刷」功能，「一键刷入驱动」改名「内核驱动」，档位说明重做并随档位变色。"
     }
   ],
   "force": false
