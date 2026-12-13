@@ -3,7 +3,7 @@
   "versionName": "1.35",
   "url": "https://github.com/hanbo201086/hb-toolbox-updates/releases/download/v1.35/HB_toolbox_1.35.apk",
   "sha256": "995f3246293a8d55182785bf3c1c0d2b8f2341554b57af095b5c0fdad18a0ac0",
-  "changelog": "1.35：性能调度从四档重构为三档（均衡/电竞/满帧），温控稳帧优先，实测打平官方调度；厂商调度屏蔽增强（小米组件级停 PowerKeeper 降帧服务、冻结 joyose 云端、vivo vperf 覆盖）；新增芯片专属优化（天玑 EAS 调度参数、骁龙/天玑老旗舰识别、线程绑核温度释放）；修复 apply.sh 语法错误导致的厂商屏蔽失效；删强制高刷、驱动改名内核驱动",
+  "changelog": "1.35：性能调度从四档重构为三档（均衡/电竞/满帧），温控稳帧优先，实测打平官方调度；厂商调度屏蔽增强（小米组件级停 PowerKeeper 降帧服务、冻结 joyose 云端、vivo vperf 覆盖）；新增芯片专属优化（天玑 EAS 调度参数、骁龙/天玑老旗舰识别、线程绑核温度释放）；修复 apply.sh 语法错误导致的厂商屏蔽失效；删强制高刷、驱动改名内核驱动；更新弹窗固定大小、更新内容可上下滑动",
   "history": [
     {
       "versionCode": 4,
@@ -28,7 +28,7 @@
     {
       "versionCode": 8,
       "versionName": "1.35",
-      "notes": "1. 性能调度大重构：四档（普通/进阶/极速/MAX）改为三档（均衡/电竞/满帧）；彻底去掉「关温控+全核拉满」策略，改为温控稳帧优先，实测帧率打平官方调度、内核温度更低。\n2. 厂商调度屏蔽增强：小米改为组件级停用 PowerKeeper 降帧服务（PowerStateMachineService）、冻结 joyose 云端下发、appops 限制；vivo 新增 vperf 配置 overlay；移除联想/红魔/三星分支。\n3. 芯片专属优化：识别具体芯片型号，天玑 1100/1200/8100/8200 等写入 EAS 调度参数（min_granularity/wakeup_granularity/nr_migrate）；线程绑核增加 ≥78℃ 温度释放。\n4. 修复致命 bug：apply.sh 存在多余 done 语法错误，导致整个调度脚本执行失败、厂商屏蔽完全失效。\n5. UI：删除「强制高刷」功能，「一键刷入驱动」改名「内核驱动」，档位说明重做并随档位变色。"
+      "notes": "1. 性能调度大重构：四档（普通/进阶/极速/MAX）改为三档（均衡/电竞/满帧）；彻底去掉「关温控+全核拉满」策略，改为温控稳帧优先，实测帧率打平官方调度、内核温度更低。\n2. 厂商调度屏蔽增强：小米改为组件级停用 PowerKeeper 降帧服务（PowerStateMachineService）、冻结 joyose 云端下发、appops 限制；vivo 新增 vperf 配置 overlay；移除联想/红魔/三星分支。\n3. 芯片专属优化：识别具体芯片型号，天玑 1100/1200/8100/8200 等写入 EAS 调度参数（min_granularity/wakeup_granularity/nr_migrate）；线程绑核增加 ≥78℃ 温度释放。\n4. 修复致命 bug：apply.sh 存在多余 done 语法错误，导致整个调度脚本执行失败、厂商屏蔽完全失效。\n5. UI：删除「强制高刷」功能，「一键刷入驱动」改名「内核驱动」，档位说明重做并随档位变色。\n6. 更新弹窗固定大小，更新内容超长时可上下滑动查看。"
     }
   ],
   "force": false
